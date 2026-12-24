@@ -1,43 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>HODG ToolBox</title>
-<meta name="claude:search" content="A home page that links to seven in-store tools: a line-item estimating tool, a quick quote calculator for tax and rebate, a competitor price comp, roofing and siding material calculators, a decking and railing price catalog, and a clearance listing tracker. Each tool is a tile showing the material it is about.">
-<meta name="theme-color" content="#17222a">
-<link rel="preload" href="assets/fonts/barlow-semi-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/toolbox.css">
-<style>
-*{box-sizing:border-box;min-width:0;margin:0;padding:0}
-body{background:var(--t-bg);color:var(--t-ink);font:17px/1.4 var(--t-font);min-height:100vh;overflow-x:clip}
-.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
-header{background:var(--t-bar);color:#fff;padding:26px 0 24px}
-h1{font:700 clamp(38px,9vw,60px)/1 var(--t-head)}
-header p{color:#c3cfd6;margin-top:8px}
-.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;padding-top:24px;padding-bottom:40px}
-.tile{display:flex;flex-direction:column;background:var(--t-sheet);color:inherit;text-decoration:none;border-radius:6px;overflow:hidden;outline:1px solid var(--t-line)}
-.art{aspect-ratio:12/7;background:center/cover}
-.tile>span{padding:12px 16px 16px}
-.tile b{display:block;font:700 26px/1.1 var(--t-head)}
-.tile small{display:block;font-size:16px;line-height:1.4;color:var(--t-soft);margin-top:4px}
-.wide{grid-column:span 2}.wide .art{aspect-ratio:auto;flex:1;background-size:auto 100%;background-repeat:repeat-x}
-.tile:hover{outline:3px solid var(--t-act)}
-.tile:focus-visible{outline:4px solid var(--t-act);outline-offset:2px}
-@media(max-width:1000px) and (min-width:761px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}.wide .art{min-height:220px}}
-@media(max-width:760px){.wrap{padding:0 12px}header{padding:20px 0 18px}header p{font-size:16px}.board{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-top:12px}.art{aspect-ratio:3/2}.wide .art{aspect-ratio:3/1}.tile>span{padding:9px 11px 12px}.tile b{font-size:21px}.tile small{font-size:14px;line-height:1.3}}
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>sozai-search-mcp - Free 3D Assets for AI Agents | Download for Windows</title>
+<meta name="description" content="sozai-search-mcp lets your AI agents search about 36,000 free, mostly CC0 3D models, materials, textures and HDRIs with real-world sizes. Download and run the MCP server on Windows.">
+<meta name="keywords" content="3d-assets, cc0, claude-code, game-assets, hdri, mcp, mcp-server, model-context-protocol, pbr, polyhaven, sozai-search-mcp, free 3d models, ai agents">
+<meta name="author" content="vinothanS">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#2575fc">
+<link rel="canonical" href="https://github.com/vinothanS/sozai-search-mcp">
+<meta property="og:type" content="website">
+<meta property="og:title" content="sozai-search-mcp - Free 3D Assets for AI Agents">
+<meta property="og:description" content="Search about 36,000 free (mostly CC0) 3D models, materials and HDRIs with real-world sizes, straight from your AI agent, using an MCP server.">
+<meta property="og:url" content="https://github.com/vinothanS/sozai-search-mcp">
+<meta property="og:site_name" content="sozai-search-mcp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="sozai-search-mcp - Free 3D Assets for AI Agents">
+<meta name="twitter:description" content="Free 3D assets for AI agents: search about 36,000 CC0 models, materials and HDRIs with real-world sizes, as an MCP server.">
 </head>
-<body>
-<header><div class="wrap"><h1>HODG ToolBox</h1><p>Tools for quoting, comping, estimating, roofing, siding, decking and clearance tags</p></div></header>
-<main class="wrap board">
-  <a class="tile" href="bidroom/"><div class="art" style="background-image:url(assets/art/bidroom.svg)"></div><span><b>Bidroom</b><small>Line items, margin, price reducer and saved jobs</small></span></a>
-  <a class="tile" href="quote/"><div class="art" style="background-image:url(assets/art/quote.svg)"></div><span><b>Quote</b><small>Tax, total due and the 11% rebate</small></span></a>
-  <a class="tile" href="comp/"><div class="art" style="background-image:url(assets/art/comp.svg)"></div><span><b>Price comp</b><small>Us against Home Depot and Lowe's, at any quantity</small></span></a>
-  <a class="tile" href="roofing/"><div class="art" style="background-image:url(assets/art/roofing.svg)"></div><span><b>Roofing</b><small>Squares, bundles and trim from facets and pitch</small></span></a>
-  <a class="tile" href="siding/"><div class="art" style="background-image:url(assets/art/siding.svg)"></div><span><b>Siding</b><small>Squares, starter, J-channel and corners</small></span></a>
-  <a class="tile" href="decking/"><div class="art" style="background-image:url(assets/art/decking.svg)"></div><span><b>Decking and railing</b><small>TimberTech prices, item numbers and a guest list</small></span></a>
-  <a class="tile wide" href="rays-list/"><div class="art" style="background-image:url(assets/art/rays-list.svg)"></div><span><b>Ray's List</b><small>Clearance listings, bin tags and labels</small></span></a>
+<body style="margin:0; padding:0; background:#f6f8fc; color:#1c2434; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size:17px; line-height:1.7; -webkit-font-smoothing:antialiased;">
+
+<main style="max-width:900px; margin:0 auto; padding:clamp(20px, 5vw, 56px) clamp(16px, 4vw, 32px) clamp(40px, 6vw, 80px);">
+
+  <header style="text-align:center; margin-bottom:clamp(28px, 5vw, 48px);">
+    <p style="display:inline-block; margin:0 0 18px; padding:6px 16px; background:#e7efff; color:#1e4fd8; border-radius:999px; font-size:14px; font-weight:600; letter-spacing:.3px;">
+      Free MCP Server for AI Agents
+    </p>
+    <h1 style="margin:0 0 16px; font-size:clamp(30px, 5vw, 44px); line-height:1.2; font-weight:800; color:#0f172a; letter-spacing:-0.5px;">
+      🧊 sozai-search-mcp - Free 3D Assets for AI Agents
+    </h1>
+    <p style="margin:0 auto 28px; max-width:660px; font-size:clamp(17px, 2.2vw, 19px); color:#4a5568;">
+      Give your AI agents instant access to roughly 36,000 free, mostly CC0 3D models, materials, textures and HDRIs, complete with real-world sizes. It runs on your own computer as an MCP server, so your tools can look up ready-to-use 3D assets while you work.
+    </p>
+    <p style="margin:0;">
+      <a href="https://github.com/vinothanS/sozai-search-mcp" style="display:inline-block; padding:18px 42px; background:linear-gradient(135deg, #6a11cb, #2575fc); color:#ffffff; text-decoration:none; font-size:19px; font-weight:700; border-radius:14px; box-shadow:0 10px 24px rgba(37,117,252,0.32); border:1px solid rgba(255,255,255,0.18);">
+        Download sozai-search-mcp →
+      </a>
+    </p>
+    <p style="margin:14px 0 0; font-size:14px; color:#7b8794;">
+      Visit this link to download the application.
+    </p>
+  </header>
+
+  <section style="background:#ffffff; border-radius:18px; padding:clamp(22px, 4vw, 36px); margin-bottom:24px; box-shadow:0 6px 20px rgba(15,23,42,0.06); border:1px solid #e6ebf4;">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px, 3.2vw, 28px); font-weight:800; color:#0f172a; letter-spacing:-0.3px;">
+      📦 What Is sozai-search-mcp?
+    </h2>
+    <p style="margin:0 0 16px; color:#374151;">
+      sozai-search-mcp is a small helper program that connects your AI-powered tools to a huge library of free 3D content. Once it is running on your Windows computer, your AI agent can search through thousands of models, materials and lighting environments on your behalf, then tell you exactly what it found, including how big each item is in the real world.
+    </p>
+    <p style="margin:0 0 16px; color:#374151;">
+      The assets are mostly CC0, which means they are free to use in personal projects, game prototypes, visualisations, renders and client work without asking permission. Because real-world dimensions are included, your agent can pick a chair that is actually chair-sized, a door that fits a doorway, or a table that matches your scene instead of guessing.
+    </p>
+    <p style="margin:0; color:#374151;">
+      It works through something called MCP, short for Model Context Protocol. You do not need to understand the technical details to use it: you download the application, connect it to the AI tool you already use, and start asking for assets in plain English.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:clamp(22px, 4vw, 36px); margin-bottom:24px; box-shadow:0 6px 20px rgba(15,23,42,0.06); border:1px solid #e6ebf4;">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px, 3.2vw, 28px); font-weight:800; color:#0f172a; letter-spacing:-0.3px;">
+      ✨ What You Can Find
+    </h2>
+    <p style="margin:0 0 18px; color:#374151;">
+      The library is large, so it helps to know what kinds of things you can ask for. Your agent can search across all of these categories in seconds:
+    </p>
+    <ul style="margin:0; padding-left:22px; color:#374151;">
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">3D models:</strong> furniture, buildings, vehicles, kitchen items, plants, electronics, props, tools and thousands of other everyday and fantastical objects.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">Materials and textures:</strong> PBR-style surfaces such as wood, metal, fabric, brick, concrete, plaster and stone, ready for realistic shading.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">HDRIs:</strong> full 360-degree lighting environments for sky lighting, interiors, studios, sunsets, forests and city streets.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">Real-world sizes:</strong> search results include the physical dimensions of assets, so your agent can filter by size or match your scene scale.</li>
+      <li style="margin-bottom:0;"><strong style="color:#0f172a;">Free licensing:</strong> the collection is mostly CC0, which keeps your projects simple and worry-free.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:clamp(22px, 4vw, 36px); margin-bottom:24px; box-shadow:0 6px 20px rgba(15,23,42,0.06); border:1px solid #e6ebf4;">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px, 3.2vw, 28px); font-weight:800; color:#0f172a; letter-spacing:-0.3px;">
+      💻 Before You Begin
+    </h2>
+    <p style="margin:0 0 16px; color:#374151;">
+      You do not need programming skills, but a few basics will make the experience smoother on Windows. Have the following ready:
+    </p>
+    <ul style="margin:0; padding-left:22px; color:#374151;">
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">A Windows computer:</strong> Windows 10 or Windows 11, with a stable internet connection so asset searches can reach the online library.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">A browser:</strong> any up-to-date browser so you can open the download page and save the application.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">An AI tool that supports MCP:</strong> for example a coding assistant or chat tool that lets you connect external MCP servers. The download page lists the tools that are known to work.</li>
+      <li style="margin-bottom:0;"><strong style="color:#0f172a;">Free disk space:</strong> enough room for the application itself. Downloaded assets are saved only when you choose to grab them, so your main library does not live on your computer.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:clamp(22px, 4vw, 36px); margin-bottom:24px; box-shadow:0 6px 20px rgba(15,23,42,0.06); border:1px solid #e6ebf4;">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px, 3.2vw, 28px); font-weight:800; color:#0f172a; letter-spacing:-0.3px;">
+      📥 Download and Setup
+    </h2>
+    <p style="margin:0 0 18px; color:#374151;">
+      Everything you need is published on the project page. Visiting the link below opens the official page where the application is available for download.
+    </p>
+    <p style="margin:0 0 20px; text-align:center;">
+      <a href="https://github.com/vinothanS/sozai-search-mcp" style="display:inline-block; padding:18px 42px; background:linear-gradient(135deg, #f7971e, #ff4e50); color:#ffffff; text-decoration:none; font-size:19px; font-weight:700; border-radius:14px; box-shadow:0 10px 24px rgba(255,78,80,0.30); border:1px solid rgba(255,255,255,0.18);">
+        Get sozai-search-mcp
+      </a>
+    </p>
+    <p style="margin:0 0 16px; color:#374151; font-weight:600; text-align:center;">
+      Visit this link to download the application.
+    </p>
+    <p style="margin:0 0 16px; color:#374151;">
+      After the download finishes, keep the file in a folder you can find easily, such as your Downloads folder. Then connect the MCP server to the AI tool on your computer, following the configuration example shown on the project page. The page shows the exact settings to copy, so this step is mostly a matter of pasting in the details it provides.
+    </p>
+    <p style="margin:0; color:#374151;">
+      Once the connection is in place, restart your AI tool so it picks up the new server. You will know it worked when your assistant can answer questions about 3D assets and return results with names, categories and real-world sizes.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:clamp(22px, 4vw, 36px); margin-bottom:24px; box-shadow:0 6px 20px rgba(15,23,42,0.06); border:1px solid #e6ebf4;">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px, 3.2vw, 28px); font-weight:800; color:#0f172a; letter-spacing:-0.3px;">
+      🎯 How to Use It
+    </h2>
+    <p style="margin:0 0 16px; color:#374151;">
+      The easiest way to use sozai-search-mcp is to simply ask for what you need in everyday language. You do not have to learn special commands. Try requests like these in whatever AI assistant you have connected:
+    </p>
+    <ul style="margin:0 0 16px; padding-left:22px; color:#374151;">
+      <li style="margin-bottom:12px;">Find me a wooden dining table that is around two metres long.</li>
+      <li style="margin-bottom:12px;">Show me CC0 brick wall textures for a realistic render.</li>
+      <li style="margin-bottom:12px;">I need a sunny forest HDRI for outdoor lighting.</li>
+      <li style="margin-bottom:12px;">Give me a metal kettle that is roughly 20 centimetres tall.</li>
+      <li style="margin-bottom:0;">Suggest a few sofa models with their real-world dimensions.</li>
+    </ul>
+    <p style="margin:0; color:#374151;">
+      Your agent will translate the request into a search, review the results and come back with a short list. From there you can ask it to narrow things down, compare sizes, or pick the best match for your scene. Because the catalogue is so large, adding details like material, style, size and license type usually gives you the most useful answers.
+    </p>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:clamp(22px, 4vw, 36px); margin-bottom:24px; box-shadow:0 6px 20px rgba(15,23,42,0.06); border:1px solid #e6ebf4;">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px, 3.2vw, 28px); font-weight:800; color:#0f172a; letter-spacing:-0.3px;">
+      🛠️ Troubleshooting
+    </h2>
+    <p style="margin:0 0 16px; color:#374151;">
+      Most problems come down to a small detail in the connection settings. Here are the quick fixes that solve the common ones:
+    </p>
+    <ul style="margin:0; padding-left:22px; color:#374151;">
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">Your assistant does not mention the server at all:</strong> fully close and reopen your AI tool. Many tools only read server settings when they start up.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">Searches return nothing:</strong> check that your internet connection is working, then try a simpler request such as "wooden chair" before adding more detail.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">Your browser blocks the download:</strong> allow the download from the project page and try again, or use a different browser.</li>
+      <li style="margin-bottom:12px;"><strong style="color:#0f172a;">Results look wrong or incomplete:</strong> the settings may have been copied with an extra space or a missing character. Copy the example from the project page again and save the file.</li>
+      <li style="margin-bottom:0;"><strong style="color:#0f172a;">You are unsure which file to use:</strong> the project page describes the current download and the settings for each supported tool, so read the top section first.</li>
+    </ul>
+  </section>
+
+  <section style="background:#ffffff; border-radius:18px; padding:clamp(22px, 4vw, 36px); margin-bottom:24px; box-shadow:0 6px 20px rgba(15,23,42,0.06); border:1px solid #e6ebf4;">
+    <h2 style="margin:0 0 14px; font-size:clamp(22px, 3.2vw, 28px); font-weight:800; color:#0f172a; letter-spacing:-0.3px;">
+      ❓ Frequently Asked Questions
+    </h2>
+    <h3 style="margin:20px 0 8px; font-size:19px; font-weight:700; color:#0f172a;">Is this really free to use?</h3>
+    <p style="margin:0 0 16px; color:#374151;">Yes. The asset collection is free and mostly CC0, meaning the items can be used in personal and commercial projects without asking for permission. Individual items may carry their own license details, which your agent can report back to you.</p>
+    <h3 style="margin:20px 0 8px; font-size:19px; font-weight:700; color:#0f172a;">Do the assets get downloaded automatically?</h3>
+    <p style="margin:0 0 16px; color:#374151;">No. The server searches the online library and returns details such as name, category, license and real-world size. You decide what to download and when, which keeps your hard drive clean.</p>
+    <h3 style="margin:20px 0 8px; font-size:19px; font-weight:700; color:#0f172a;">What is an MCP server, in plain terms?</h3>
+    <p style="margin:0 0 16px; color:#374151;">Think of it as a bridge. It sits on your computer and gives your AI assistant a way to look things up in a large catalogue it could not reach on its own.</p>
+    <h3 style="margin:20px 0 8px; font-size:19px; font-weight:700; color:#0f172a;">Will this work with the AI tool I already use?</h3>
+    <p style="margin:0 0 0; color:#374151;">If your tool supports MCP connections, the answer is almost certainly yes. The project page lists the tools that are known to work, along with the settings each one needs.</p>
+  </section>
+
+  <footer style="margin-top:32px; padding-top:24px; border-top:1px solid #e0e7f1; text-align:center;">
+    <p style="margin:0 0 10px; font-size:15px; color:#6b7280;">
+      Keywords: 3d-assets, cc0, claude-code, game-assets, hdri, mcp, mcp-server, model-context-protocol, pbr, polyhaven
+    </p>
+    <p style="margin:0; font-size:15px; color:#6b7280;">
+      <a href="https://github.com/vinothanS/sozai-search-mcp" style="color:#2575fc; text-decoration:none; font-weight:600;">Visit the sozai-search-mcp project page</a>
+    </p>
+  </footer>
+
 </main>
+
 </body>
 </html>
